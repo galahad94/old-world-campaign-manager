@@ -1,0 +1,10 @@
+{
+  "name": "Old World Campaign Manager",
+  "short_name": "OW Campaign",
+  "description": "Beheer je Old World narratieve campagne.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efdf",
+  "theme_color": "#26382d",
+  "icons": []
+}
